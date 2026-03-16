@@ -108,7 +108,7 @@ function AuthForm({ route, method }: Props) {
               />
             )}
 
-            <Button type="submit" className="w-full" disabled={loading}>
+            <Button type="submit" className="w-full mt-2" disabled={loading}>
               {loading
                 ? "Please wait..."
                 : isLogin
